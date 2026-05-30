@@ -80,6 +80,122 @@ export const UNIT_OPINIONS: Unit = {
         },
       ],
     },
+    {
+      slug: "opinions-structurer",
+      title: "Structuring an argument",
+      estMinutes: 9,
+      pages: [
+        {
+          type: "intro",
+          heading: "Building a point, French-style",
+          body: [
+            "The French education system drills structured argument, and it shows in conversation. A clear opinion has a shape: state it, support it with reasons and examples, then conclude.",
+            "Ordering words give that shape: <em>premièrement / d'abord</em> (firstly), <em>deuxièmement / ensuite</em> (secondly), <em>enfin</em> (finally). To introduce support: <em>par exemple</em> (for example), <em>en effet</em> (indeed), <em>c'est pourquoi</em> (that's why).",
+            "To wrap up: <em>en conclusion</em>, <em>pour conclure</em>, <em>finalement</em>, or the very common spoken <em>du coup</em> (so, as a result).",
+          ],
+          keyPoint: "Shape it: d'abord / ensuite / enfin. Support: par exemple, en effet. Conclude: en conclusion, pour conclure.",
+        },
+        {
+          type: "vocab",
+          heading: "Structuring words",
+          items: [
+            { fr: "premièrement / d'abord", en: "firstly / first" },
+            { fr: "deuxièmement / ensuite", en: "secondly / next" },
+            { fr: "enfin", en: "finally, lastly" },
+            { fr: "par exemple", en: "for example" },
+            { fr: "en effet", en: "indeed (confirming)" },
+            { fr: "c'est pourquoi", en: "that's why" },
+            { fr: "d'une part… d'autre part", en: "on one hand… on the other" },
+            { fr: "en conclusion / pour conclure", en: "in conclusion" },
+          ],
+        },
+        {
+          type: "orderWords",
+          heading: "Order the argument",
+          intro: "Arrange the words into a well-structured sentence.",
+          items: [
+            { tokens: ["D'abord,", "le", "métro", "est", "rapide", "et", "pratique."], en: "Firstly, the metro is fast and practical." },
+            { tokens: ["Ensuite,", "il", "est", "moins", "cher", "que", "le", "taxi."], en: "Secondly, it's cheaper than a taxi." },
+            { tokens: ["Par", "exemple,", "un", "ticket", "coûte", "deux", "euros."], en: "For example, a ticket costs two euros." },
+            { tokens: ["En", "conclusion,", "je", "préfère", "le", "métro."], en: "In conclusion, I prefer the metro." },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "Firstly, it's cheaper. Secondly, it's faster. That's why I prefer the train.",
+          reference: "Premièrement, c'est moins cher. Deuxièmement, c'est plus rapide. C'est pourquoi je préfère le train.",
+          hint: "firstly = premièrement; secondly = deuxièmement; that's why = c'est pourquoi",
+        },
+      ],
+    },
+    {
+      slug: "opinions-nuancer",
+      title: "Disagreeing & nuancing politely",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "How to disagree without a fight",
+          body: [
+            "Debate is welcome in France, but skilled speakers nuance rather than bulldoze. The move is to <strong>concede</strong> a point, then <strong>pivot</strong>: <em>Certes, … mais …</em> (Admittedly, … but …), <em>Tu as raison, cependant …</em>",
+            "To soften disagreement: <em>Je comprends, mais je ne suis pas tout à fait d'accord</em> (I understand, but I don't entirely agree), <em>Je ne suis pas sûr(e)</em> (I'm not sure), <em>C'est discutable</em> (That's debatable).",
+            "To agree partially: <em>Dans une certaine mesure</em> (To some extent), <em>Ça se peut</em> (That may be), <em>Oui et non</em> (Yes and no).",
+          ],
+          keyPoint: "Concede then pivot: Certes… mais… Soften: Je ne suis pas sûr / C'est discutable. Partial: dans une certaine mesure.",
+        },
+        {
+          type: "vocab",
+          heading: "Nuancing phrases",
+          items: [
+            { fr: "Certes, … mais …", en: "Admittedly, … but …" },
+            { fr: "Je comprends, mais…", en: "I understand, but…" },
+            { fr: "Je ne suis pas tout à fait d'accord.", en: "I don't entirely agree." },
+            { fr: "Je ne suis pas sûr(e).", en: "I'm not sure." },
+            { fr: "C'est discutable.", en: "That's debatable." },
+            { fr: "Dans une certaine mesure.", en: "To some extent." },
+            { fr: "Ça se peut.", en: "That may be / possibly." },
+            { fr: "Oui et non.", en: "Yes and no." },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "A nuanced disagreement",
+          lines: [
+            { speaker: "Hugo", fr: "La voiture, c'est quand même plus pratique que le métro.", en: "The car is still more practical than the metro." },
+            { speaker: "You", fr: "Certes, mais en ville, c'est souvent plus lent à cause des bouchons.", en: "Admittedly, but in the city it's often slower because of traffic jams." },
+            { speaker: "Hugo", fr: "C'est vrai. Pourtant, avec des enfants, c'est plus simple.", en: "That's true. Yet with children, it's simpler." },
+            { speaker: "You", fr: "Dans une certaine mesure, oui. Mais ça coûte cher.", en: "To some extent, yes. But it's expensive." },
+            { speaker: "Hugo", fr: "Là, je suis d'accord avec toi.", en: "On that, I agree with you." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Nuance check",
+          questions: [
+            {
+              q: "'Certes, mais…' is used to…",
+              options: ["fully agree", "concede a point before disagreeing", "change the subject", "end the debate"],
+              correct: 1,
+              fb: "'Certes… mais…' concedes (admittedly) then pivots to your counterpoint.",
+            },
+            {
+              q: "A polite way to push back is…",
+              options: ["Tu as tort!", "N'importe quoi!", "Je ne suis pas tout à fait d'accord.", "C'est faux."],
+              correct: 2,
+              fb: "'Je ne suis pas tout à fait d'accord' softens disagreement (not entirely).",
+            },
+            {
+              q: "'Dans une certaine mesure' means…",
+              options: ["completely", "to some extent", "not at all", "on the contrary"],
+              correct: 1,
+              fb: "It signals partial agreement: to some extent / up to a point.",
+            },
+          ],
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

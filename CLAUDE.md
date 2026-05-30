@@ -4,7 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A personal French-learning web app for an A2–B1 English speaker. Single-user, no auth. Two loops: **Read** (paste French text → tap unknown words → save with their source sentence) and **Review** (FSRS-scheduled flashcards built from those saves). Live at `https://french-tutor.vercel.app` (push to `main` on `aidanlconnolly/french-tutor` auto-deploys via Vercel).
+A personal French-learning web app for an A2–B1 English speaker, Paris-themed (A0→B1). Single-user, no auth. Three loops:
+- **Roadmap** (`/`) — 35 units across 8 stages; each unit is a sequence of lessons ending in a checkpoint quiz.
+- **Read** — a structured **Daily read** (`/read/[slug]`, 8 graded stories) *or* the free-form **Reader** (`/tools/reader`, paste any French text). Both let you tap unknown words to save them with their source sentence.
+- **Review** (`/tools/review`) — FSRS-scheduled flashcards built from saved words; browse them in the **Deck** (`/tools/deck`).
+
+Live at `https://french-tutor-ivory.vercel.app` (push to `main` on `aidanlconnolly/french-tutor` auto-deploys via Vercel).
 
 ## Stack
 
@@ -19,7 +24,7 @@ A personal French-learning web app for an A2–B1 English speaker. Single-user, 
 
 ```bash
 # All node commands need this PATH prefix (homebrew node isn't on $PATH)
-PATH=/opt/homebrew/bin:$PATH npm run dev         # Turbopack dev server, port 5600 via .claude/launch.json
+PATH=/opt/homebrew/bin:$PATH npm run dev         # Turbopack dev server; preview port 5650 via ../.claude/launch.json
 PATH=/opt/homebrew/bin:$PATH npm run build       # production build (catches TS errors)
 PATH=/opt/homebrew/bin:$PATH npm run lint        # ESLint (strict; no `any`, no setState-in-effect)
 
@@ -68,6 +73,21 @@ All backend lives in `lib/actions/*.ts`, each with `"use server"` at the top. No
 
 `<WordPopover>` is keyed on `${surface}|${sentence}` from `<Reader>`. Tapping a new word remounts the popover, so we don't need a state-reset effect (and don't trigger the `react-hooks/set-state-in-effect` lint rule).
 
+### Curriculum content (the bulk of the codebase)
+
+All lesson/reading content is **hand-authored TypeScript data** under `lib/content/` — there is no CMS or API. This is where most edits land.
+
+- `types.ts` — the contract. A `Lesson` holds a `LessonPage[]`, where `LessonPage` is a **discriminated union** on `type` (intro, vocab, dialogue, conjugation, multipleChoice, fillBlank, orderWords, translate, listen, pronounce, tip, checkpoint). Target-language fields are always named **`fr`** with an English `en` alongside (e.g. `{ fr, en }`, `titleFr`/`titleEn`, `qFr`). Keep this naming when adding content — components and the DB `examples` JSON type depend on it.
+- `units/01-…ts` … `units/35-…ts` — one `Unit` per file (slug, stage, order, icon, lessons, checkpoint). Each must be imported and listed in `units/index.ts` (`UNITS` array). `findUnit` / `findLesson` / `findUnitByLessonSlug` resolve route params.
+- `reads/01-…ts` … `08-…ts` — one `DailyRead` per file (graded `difficulty` 4→9), registered in `reads/index.ts`. `pickTodaysRead(completedCount)` rotates through them by progress.
+- `stages.ts` — `STAGES` (8) and `UNIT_OUTLINE` (all 35 unit previews, used for locked/roadmap display even before a unit is fully authored).
+
+### Lesson rendering engine
+
+`components/LessonPlayer.tsx` walks a lesson's pages one at a time. It dispatches on `page.type` to a dedicated renderer in `components/pages/` (one per union variant). Every page component takes the **uniform `{ page, setDone }` contract**: it calls `setDone(true)` when the user has satisfied that page (e.g. all questions attempted), which gates the "Next" button. Per-page progress is persisted to `localStorage` so a refresh resumes mid-lesson; finishing the last page calls `markLessonDone` and clears that key. To add a new page type: extend the union in `types.ts`, add a renderer in `components/pages/`, and add its `case` to `LessonPlayer`'s switch.
+
+Note: words enter the FSRS deck **only** through the tap→popover→save flow (`<Reader>`, `<DailyReadView>`, `<TappableSentence>` → `lookupWord`/`saveCardForWord`), not from lesson exercises.
+
 ## Critical conventions
 
 - **All French text gets `.normalize("NFC")`** before storage or tokenization. Diacritics (`à â é è ê ë î ï ô ù û ü ç`) must round-trip.
@@ -81,7 +101,7 @@ All backend lives in `lib/actions/*.ts`, each with `"use server"` at the top. No
 All three are required in `.env.local` (committed via `.env.local.example`) and in Vercel Project Settings → Environment Variables → production. All three are already configured for production.
 
 - `ANTHROPIC_API_KEY`
-- `TURSO_DATABASE_URL` — `libsql://french-tutor-aidanlconnolly.turso.io`
+- `TURSO_DATABASE_URL` — `libsql://french-tutor-aidanlconnolly.aws-us-east-2.turso.io`
 - `TURSO_AUTH_TOKEN`
 
 ## Token-conscious workflow (per the user)

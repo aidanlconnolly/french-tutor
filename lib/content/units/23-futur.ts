@@ -85,6 +85,121 @@ export const UNIT_FUTUR: Unit = {
         },
       ],
     },
+    {
+      slug: "futur-quand",
+      title: "Quand, dès que & sequencing the future",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "A trap: French uses the future after 'quand'",
+          body: [
+            "This is one of the biggest differences from English. After <em>quand</em> (when), <em>dès que</em> / <em>aussitôt que</em> (as soon as), and <em>lorsque</em> (when), if the action is in the future, French uses the <strong>futur simple</strong> — where English uses the present.",
+            "English: 'When I <em>have</em> time, I'll call you.' French: <em>Quand j'<strong>aurai</strong> le temps, je t'appellerai.</em> Both clauses are in the future in French.",
+            "It feels strange at first because the 'quand' clause sounds like a condition. But the rule is simple: future meaning after quand/dès que → futur simple.",
+          ],
+          keyPoint: "After quand / dès que / lorsque with future meaning, use futur simple in BOTH clauses (unlike English).",
+        },
+        {
+          type: "vocab",
+          heading: "Future time markers",
+          items: [
+            { fr: "quand", en: "when", note: "+ futur for future actions" },
+            { fr: "dès que / aussitôt que", en: "as soon as", note: "+ futur" },
+            { fr: "lorsque", en: "when (more formal)" },
+            { fr: "bientôt", en: "soon" },
+            { fr: "dans une heure / dans deux jours", en: "in an hour / in two days" },
+            { fr: "la semaine prochaine", en: "next week" },
+            { fr: "l'année prochaine", en: "next year" },
+            { fr: "un jour", en: "one day, someday" },
+          ],
+        },
+        {
+          type: "fillBlank",
+          heading: "Futur after quand / dès que",
+          items: [
+            { template: "Quand j'___ (avoir) le temps, je viendrai. (will have)", answer: "aurai", en: "When I have time, I'll come." },
+            { template: "Dès que tu ___ (arriver), appelle-moi. (arrive)", answer: "arriveras", en: "As soon as you arrive, call me." },
+            { template: "Quand nous ___ (être) à Paris, nous visiterons le Louvre.", answer: "serons", en: "When we are in Paris, we'll visit the Louvre." },
+            { template: "Je te dirai dès que je ___ (savoir). (know)", answer: "saurai", en: "I'll tell you as soon as I know." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Quand + futur check",
+          questions: [
+            {
+              q: "'When I'm older, I'll travel.' →",
+              options: ["Quand je suis plus vieux, je voyagerai.", "Quand je serai plus vieux, je voyagerai.", "Quand je serai plus vieux, je voyage.", "Quand j'ai été plus vieux, je voyagerai."],
+              correct: 1,
+              fb: "Future meaning after 'quand' → futur in both clauses: serai … voyagerai.",
+            },
+            {
+              q: "After 'dès que' referring to the future, French uses…",
+              options: ["the present", "the futur simple", "the imparfait", "the passé composé"],
+              correct: 1,
+              fb: "dès que / quand / lorsque + future meaning → futur simple, unlike English.",
+            },
+            {
+              q: "'Dans deux jours' means…",
+              options: ["two days ago", "in two days (from now)", "every two days", "for two days"],
+              correct: 1,
+              fb: "'Dans + duration' points forward: in two days.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      slug: "futur-projets",
+      title: "Making plans & arranging to meet",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Inviting and arranging",
+          body: [
+            "To suggest plans, French has friendly openers: <em>Ça te dit de…?</em> (Do you fancy…?), <em>On pourrait…</em> (We could…), <em>Tu es libre…?</em> (Are you free…?).",
+            "To leave things open: <em>On verra</em> (we'll see), <em>Je te dirai</em> (I'll let you know), <em>Je te tiens au courant</em> (I'll keep you posted).",
+            "These mix the futur simple, the futur proche, and the present naturally — just like real conversation.",
+          ],
+          keyPoint: "Suggest: Ça te dit de…? / On pourrait… / Tu es libre…? Keep open: on verra / je te dirai.",
+        },
+        {
+          type: "vocab",
+          heading: "Plans & invitations",
+          items: [
+            { fr: "Ça te dit de…?", en: "Do you fancy…? / How about…?" },
+            { fr: "On pourrait…", en: "We could…" },
+            { fr: "Tu es libre samedi?", en: "Are you free Saturday?" },
+            { fr: "On se voit quand?", en: "When shall we meet?" },
+            { fr: "Je te dirai.", en: "I'll let you know." },
+            { fr: "On verra.", en: "We'll see." },
+            { fr: "Ça marche / Ça me va.", en: "That works / That's fine by me." },
+            { fr: "On se retrouve devant…", en: "Let's meet in front of…" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "Planning the weekend",
+          lines: [
+            { speaker: "Julien", fr: "Ça te dit de visiter Versailles samedi?", en: "Do you fancy visiting Versailles on Saturday?" },
+            { speaker: "You", fr: "Bonne idée! On pourrait partir le matin.", en: "Good idea! We could leave in the morning." },
+            { speaker: "Julien", fr: "Parfait. On se retrouve devant la gare à neuf heures?", en: "Perfect. Shall we meet in front of the station at nine?" },
+            { speaker: "You", fr: "Ça marche. Je prendrai les billets.", en: "That works. I'll get the tickets." },
+            { speaker: "Julien", fr: "Super. Je te tiens au courant pour la météo!", en: "Great. I'll keep you posted about the weather!" },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "Are you free tomorrow? We could meet in front of the museum at two.",
+          reference: "Tu es libre demain? On pourrait se retrouver devant le musée à deux heures.",
+          hint: "free = libre; we could = on pourrait; meet up = se retrouver",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

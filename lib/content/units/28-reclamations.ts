@@ -81,6 +81,123 @@ export const UNIT_RECLAMATIONS: Unit = {
         },
       ],
     },
+    {
+      slug: "reclamations-service",
+      title: "When service goes wrong",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Raising a problem in a restaurant or hotel",
+          body: [
+            "Service issues happen — a cold dish, a wrong order, a noisy room. The calm-but-clear approach from the last lesson applies. Describe the issue factually and propose what you'd like done.",
+            "Restaurant issues: <em>Le plat est froid</em> (the dish is cold), <em>Ce n'est pas cuit</em> (it's not cooked), <em>On attend depuis longtemps</em> (we've been waiting a long time).",
+            "When it matters, you can ask for a gesture: <em>un geste commercial</em> is the French term for goodwill compensation (a discount, a free coffee). Ask gently: <em>Vous pouvez faire un geste?</em>",
+          ],
+          keyPoint: "State the issue factually + propose a fix. Goodwill compensation = un geste commercial.",
+        },
+        {
+          type: "vocab",
+          heading: "Service-problem vocabulary",
+          items: [
+            { fr: "Le plat est froid.", en: "The dish is cold." },
+            { fr: "Ce n'est pas assez cuit.", en: "It's not cooked enough." },
+            { fr: "On attend depuis longtemps.", en: "We've been waiting a long time." },
+            { fr: "Il y a une erreur dans l'addition.", en: "There's a mistake on the bill." },
+            { fr: "La chambre est bruyante.", en: "The room is noisy." },
+            { fr: "Ce n'est pas acceptable.", en: "This isn't acceptable." },
+            { fr: "un geste commercial", en: "goodwill gesture / compensation" },
+            { fr: "Que proposez-vous?", en: "What do you suggest?" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "A problem at dinner",
+          lines: [
+            { speaker: "You", fr: "Excusez-moi, le plat est froid et ce n'est pas ce que j'ai commandé.", en: "Excuse me, the dish is cold and it's not what I ordered." },
+            { speaker: "Serveur", fr: "Je suis vraiment désolé. Je le rapporte en cuisine tout de suite.", en: "I'm really sorry. I'll take it back to the kitchen right away." },
+            { speaker: "You", fr: "Merci. On attend depuis assez longtemps, vous savez.", en: "Thank you. We've been waiting quite a while, you know." },
+            { speaker: "Serveur", fr: "Je comprends. Je vous offre un dessert pour me faire pardonner.", en: "I understand. I'll offer you a dessert to make up for it." },
+            { speaker: "You", fr: "C'est gentil, merci.", en: "That's kind, thank you." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Service-problem check",
+          questions: [
+            {
+              q: "'Un geste commercial' is…",
+              options: ["a hand signal", "a goodwill gesture/compensation", "a business card", "a sales pitch"],
+              correct: 1,
+              fb: "It's the French term for goodwill compensation — a discount, free item, etc.",
+            },
+            {
+              q: "How do you politely say the dish is cold?",
+              options: ["Le plat est nul.", "Le plat est froid.", "Le plat est cher.", "Le plat est petit."],
+              correct: 1,
+              fb: "'Le plat est froid' states the issue factually and politely.",
+            },
+            {
+              q: "A good way to invite a solution is…",
+              options: ["C'est nul!", "Que proposez-vous?", "Je m'en vais.", "C'est tout."],
+              correct: 1,
+              fb: "'Que proposez-vous?' (What do you suggest?) keeps it constructive.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      slug: "reclamations-droits",
+      title: "Refunds, warranties & consumer rights",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Escalating through the proper channels",
+          body: [
+            "If a shop won't help, France has strong consumer protections. Key terms: <em>le service client</em> (customer service), <em>la garantie</em> (warranty), and <em>le droit de rétractation</em> — a 14-day right to withdraw from most online purchases.",
+            "To escalate politely but firmly: <em>Je souhaite faire une réclamation</em> (I wish to file a complaint), <em>Quels sont mes droits?</em> (What are my rights?).",
+            "For a faulty product, the law is on your side: <em>la garantie légale de conformité</em> covers defects for two years. You don't have to accept only <em>un avoir</em> (store credit) if the item was faulty.",
+          ],
+          keyPoint: "service client, garantie, droit de rétractation (14 days online). 'Je souhaite faire une réclamation.'",
+        },
+        {
+          type: "vocab",
+          heading: "Consumer-rights vocabulary",
+          items: [
+            { fr: "le service client", en: "customer service" },
+            { fr: "faire une réclamation", en: "to file a complaint" },
+            { fr: "la garantie", en: "the warranty / guarantee" },
+            { fr: "le droit de rétractation", en: "the right of withdrawal (14 days online)" },
+            { fr: "un remboursement / un avoir", en: "a refund / store credit" },
+            { fr: "défectueux / défectueuse", en: "defective, faulty" },
+            { fr: "Quels sont mes droits?", en: "What are my rights?" },
+            { fr: "le litige", en: "the dispute" },
+            { fr: "le numéro de commande", en: "the order number" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "Calling customer service",
+          lines: [
+            { speaker: "Service", fr: "Service client, bonjour. En quoi puis-je vous aider?", en: "Customer service, hello. How can I help you?" },
+            { speaker: "You", fr: "Bonjour. Je souhaite faire une réclamation. Mon appareil est défectueux.", en: "Hello. I wish to file a complaint. My device is faulty." },
+            { speaker: "Service", fr: "Vous avez le numéro de commande?", en: "Do you have the order number?" },
+            { speaker: "You", fr: "Oui. Il est encore sous garantie. Je voudrais un remboursement.", en: "Yes. It's still under warranty. I'd like a refund." },
+            { speaker: "Service", fr: "Bien sûr, vous y avez droit. Je lance la procédure.", en: "Of course, you're entitled to it. I'll start the process." },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "I wish to file a complaint. The product is faulty and still under warranty.",
+          reference: "Je souhaite faire une réclamation. Le produit est défectueux et encore sous garantie.",
+          hint: "file a complaint = faire une réclamation; faulty = défectueux; under warranty = sous garantie",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

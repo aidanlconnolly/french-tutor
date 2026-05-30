@@ -68,6 +68,121 @@ export const UNIT_CONNECTEURS: Unit = {
         },
       ],
     },
+    {
+      slug: "connecteurs-cause-consequence",
+      title: "Cause, consequence & contrast",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Saying why — and choosing the right 'because'",
+          body: [
+            "French distinguishes the kind of cause. <strong>Parce que</strong> answers a 'why' directly. <strong>Car</strong> is the same but more formal/written. <strong>Puisque</strong> means 'since/given that' — a cause both speakers already know.",
+            "For cause expressed with a noun (not a clause), French splits by good vs bad: <strong>à cause de</strong> = because of (negative/neutral), <strong>grâce à</strong> = thanks to (positive). <em>Je suis en retard à cause du métro</em> vs <em>J'ai réussi grâce à toi</em>.",
+            "For consequence, spoken French loves <strong>du coup</strong> (so / as a result) alongside <em>donc</em> and <em>alors</em>. For contrast beyond <em>mais</em>: <strong>pourtant</strong> / <strong>cependant</strong> (however) and <strong>malgré</strong> (despite + noun).",
+          ],
+          keyPoint: "parce que/car/puisque + clause. à cause de (bad) vs grâce à (good) + noun. du coup = so (spoken).",
+        },
+        {
+          type: "vocab",
+          heading: "Cause, consequence & contrast",
+          items: [
+            { fr: "parce que", en: "because", note: "most common; + full clause" },
+            { fr: "car", en: "because / for", note: "more formal/written" },
+            { fr: "puisque", en: "since, given that", note: "cause already known to both" },
+            { fr: "à cause de", en: "because of (negative)", note: "+ noun: à cause de la pluie" },
+            { fr: "grâce à", en: "thanks to (positive)", note: "+ noun: grâce à mes amis" },
+            { fr: "du coup", en: "so, as a result", note: "very common in speech" },
+            { fr: "pourtant / cependant", en: "however, yet", note: "cependant is more formal" },
+            { fr: "malgré", en: "despite, in spite of", note: "+ noun: malgré la pluie" },
+          ],
+        },
+        {
+          type: "fillBlank",
+          heading: "Choose the connector",
+          items: [
+            { template: "Le train est annulé ___ la grève. (because of)", answer: "à cause de", en: "The train is cancelled because of the strike.", options: ["grâce à", "à cause de", "parce que", "malgré"] },
+            { template: "J'ai trouvé l'hôtel ___ ton plan. (thanks to)", answer: "grâce à", en: "I found the hotel thanks to your map.", options: ["à cause de", "grâce à", "puisque", "pourtant"] },
+            { template: "Il pleut, ___ on reste à l'hôtel. (so)", answer: "du coup", en: "It's raining, so we're staying at the hotel.", options: ["malgré", "du coup", "car", "pourtant"] },
+            { template: "___ il fait froid, je sors. (despite the cold... I go out)", answer: "Malgré", en: "Despite the cold, I'm going out.", options: ["Parce que", "Malgré", "Grâce à", "Puisque"] },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Cause & contrast check",
+          questions: [
+            {
+              q: "Which means 'thanks to' (positive cause)?",
+              options: ["à cause de", "grâce à", "malgré", "pourtant"],
+              correct: 1,
+              fb: "'grâce à' = thanks to (positive). 'à cause de' is for negative/neutral causes.",
+            },
+            {
+              q: "'Du coup' is closest to…",
+              options: ["however", "so / as a result", "despite", "because"],
+              correct: 1,
+              fb: "'Du coup' = so/as a result — extremely common in spoken French.",
+            },
+            {
+              q: "'Malgré' is followed by…",
+              options: ["a full clause", "a noun (despite + noun)", "an infinitive", "nothing"],
+              correct: 1,
+              fb: "'Malgré' takes a noun: malgré la pluie. For a clause you'd use 'bien que' + subjunctive.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      slug: "connecteurs-temps",
+      title: "Time words & sequencing a story",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Putting events in order",
+          body: [
+            "To narrate — even simply — you need time markers. Some position events relative to each other (<em>avant</em>, <em>après</em>, <em>pendant</em>), others anchor them on a timeline (<em>hier</em>, <em>aujourd'hui</em>, <em>demain</em>, <em>maintenant</em>).",
+            "Two that confuse English speakers: <strong>depuis</strong> = 'since / for' an ongoing situation (<em>J'habite ici depuis 2020</em> — and I still do), and <strong>il y a</strong> = 'ago' (<em>il y a deux ans</em> — two years ago).",
+            "<em>Avant de</em> and <em>après</em> change shape with verbs: <em>avant de partir</em> (before leaving, + infinitive), <em>après être parti</em> (after having left). For now, learn <em>avant de</em> + infinitive.",
+          ],
+          keyPoint: "depuis = since/for (still ongoing). il y a + duration = ago. avant de + infinitive = before doing.",
+        },
+        {
+          type: "vocab",
+          heading: "Time expressions",
+          items: [
+            { fr: "d'abord, ensuite, enfin", en: "first, then, finally" },
+            { fr: "avant / après", en: "before / after" },
+            { fr: "avant de partir", en: "before leaving", note: "avant de + infinitive" },
+            { fr: "pendant", en: "during, for (a period)", note: "pendant les vacances" },
+            { fr: "depuis", en: "since / for (still true)", note: "depuis deux ans" },
+            { fr: "il y a (deux jours)", en: "(two days) ago" },
+            { fr: "déjà / pas encore", en: "already / not yet" },
+            { fr: "ne … plus", en: "no longer, not anymore", note: "wraps the verb" },
+            { fr: "tout de suite / bientôt", en: "right away / soon" },
+          ],
+        },
+        {
+          type: "orderWords",
+          heading: "Sequence the sentence",
+          items: [
+            { tokens: ["D'abord", "je", "prends", "un", "café,", "ensuite", "je", "pars."], en: "First I have a coffee, then I leave." },
+            { tokens: ["J'habite", "à", "Paris", "depuis", "trois", "ans."], en: "I've lived in Paris for three years." },
+            { tokens: ["Je", "suis", "arrivé", "il", "y", "a", "deux", "jours."], en: "I arrived two days ago." },
+            { tokens: ["Lave-toi", "les", "mains", "avant", "de", "manger."], en: "Wash your hands before eating." },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "I've been learning French for two months. I arrived in Paris three weeks ago.",
+          reference: "J'apprends le français depuis deux mois. Je suis arrivé à Paris il y a trois semaines.",
+          hint: "ongoing 'for' = depuis; 'ago' = il y a + duration",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

@@ -130,6 +130,90 @@ export const UNIT_ARTICLES: Unit = {
         },
       ],
     },
+    {
+      slug: "articles-adjectifs",
+      title: "Adjectives: agreement & position",
+      estMinutes: 9,
+      pages: [
+        {
+          type: "intro",
+          heading: "Adjectives agree, and most come after the noun",
+          body: [
+            "French adjectives change to match the gender and number of the noun they describe. The basic pattern: add <strong>-e</strong> for feminine, <strong>-s</strong> for plural, <strong>-es</strong> for both: <em>un chat noir, une robe noire, des chats noirs, des robes noires</em>.",
+            "If the adjective already ends in <em>-e</em> (like <em>rouge</em>, <em>jeune</em>), the feminine form doesn't change. Some have irregular feminines: <em>beau → belle</em>, <em>vieux → vieille</em>, <em>blanc → blanche</em>, <em>bon → bonne</em>.",
+            "Crucially, most French adjectives go <strong>after</strong> the noun, the opposite of English: <em>une voiture rouge</em> (a red car), <em>un vin français</em> (a French wine). A small, common set goes before.",
+          ],
+          keyPoint: "Agreement: +e (fem), +s (plural), +es (both). Most adjectives follow the noun.",
+        },
+        {
+          type: "vocab",
+          heading: "Common adjectives (m / f)",
+          items: [
+            { fr: "grand / grande", en: "big, tall" },
+            { fr: "petit / petite", en: "small, short" },
+            { fr: "bon / bonne", en: "good", note: "doubles the n" },
+            { fr: "beau / belle", en: "beautiful, handsome", note: "irregular feminine" },
+            { fr: "nouveau / nouvelle", en: "new", note: "irregular feminine" },
+            { fr: "vieux / vieille", en: "old", note: "irregular feminine" },
+            { fr: "blanc / blanche", en: "white", note: "irregular feminine" },
+            { fr: "cher / chère", en: "expensive; dear" },
+            { fr: "français / française", en: "French" },
+            { fr: "rouge / rouge", en: "red", note: "already ends in -e: no change" },
+          ],
+        },
+        {
+          type: "tip",
+          heading: "BAGS — the adjectives that come first",
+          body: "A handful of frequent adjectives go <strong>before</strong> the noun. Remember them as <strong>BAGS</strong>: <em>Beauty</em> (beau, joli), <em>Age</em> (jeune, vieux, nouveau), <em>Goodness</em> (bon, mauvais), <em>Size</em> (grand, petit, gros). Everything else — colour, nationality, shape, most descriptions — comes after.",
+          example: { fr: "une jolie petite maison blanche", en: "a pretty little white house (BAGS first, colour after)" },
+        },
+        {
+          type: "fillBlank",
+          heading: "Make the adjective agree",
+          items: [
+            { template: "une voiture ___ (rouge)", answer: "rouge", en: "a red car" },
+            { template: "une ___ maison (grand)", answer: "grande", en: "a big house" },
+            { template: "des fleurs ___ (blanc)", answer: "blanches", en: "white flowers" },
+            { template: "une ___ amie (bon)", answer: "bonne", en: "a good (female) friend" },
+          ],
+        },
+        {
+          type: "orderWords",
+          heading: "Place the adjective",
+          intro: "Build the phrase — decide whether the adjective goes before or after the noun.",
+          items: [
+            { tokens: ["un", "vin", "rouge"], en: "a red wine" },
+            { tokens: ["une", "belle", "vue"], en: "a beautiful view" },
+            { tokens: ["un", "petit", "café"], en: "a small coffee" },
+            { tokens: ["une", "voiture", "française"], en: "a French car" },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Adjective check",
+          questions: [
+            {
+              q: "How do you say 'a red car' (voiture is feminine)?",
+              options: ["une rouge voiture", "une voiture rouge", "un voiture rouge", "une voiture rouges"],
+              correct: 1,
+              fb: "Colour follows the noun; 'rouge' already ends in -e so no change: une voiture rouge.",
+            },
+            {
+              q: "Which adjective goes BEFORE the noun?",
+              options: ["français", "rouge", "petit", "intéressant"],
+              correct: 2,
+              fb: "'petit' is a BAGS adjective (Size) — it precedes: un petit chien. The others follow.",
+            },
+            {
+              q: "The feminine of 'beau' is…",
+              options: ["beaue", "belle", "beaune", "bela"],
+              correct: 1,
+              fb: "beau → belle (irregular). Also nouveau → nouvelle, vieux → vieille.",
+            },
+          ],
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

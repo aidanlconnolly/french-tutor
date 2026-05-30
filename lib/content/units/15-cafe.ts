@@ -78,6 +78,128 @@ export const UNIT_CAFE: Unit = {
         },
       ],
     },
+    {
+      slug: "cafe-petit-dejeuner",
+      title: "Breakfast & light bites",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Le petit-déjeuner, French style",
+          body: [
+            "French breakfast is light and sweet: <em>une viennoiserie</em> (croissant, pain au chocolat) with <em>un café</em> or <em>un chocolat chaud</em>. A classic café formula is <em>la formule petit-déjeuner</em> — a set price for a hot drink, juice, and bread or pastry.",
+            "You'll choose <em>sur place</em> (to have here) or <em>à emporter</em> (to take away). Bakeries (<em>boulangeries</em>) are often better and cheaper than cafés for the pastries themselves.",
+            "Don't confuse the meals: <em>le petit-déjeuner</em> = breakfast, <em>le déjeuner</em> = lunch, <em>le dîner</em> = dinner. And <em>le goûter</em> is the afternoon snack, sacred to French children.",
+          ],
+          keyPoint: "sur place = eat in. à emporter = take away. petit-déj / déjeuner / dîner = breakfast / lunch / dinner.",
+        },
+        {
+          type: "vocab",
+          heading: "Breakfast items",
+          items: [
+            { fr: "une viennoiserie", en: "a pastry (croissant family)" },
+            { fr: "un pain au chocolat", en: "a chocolate-filled pastry", note: "called 'chocolatine' in SW France" },
+            { fr: "une baguette / une demi-baguette", en: "a baguette / half-baguette" },
+            { fr: "du beurre / de la confiture", en: "butter / jam" },
+            { fr: "un œuf à la coque", en: "a soft-boiled egg" },
+            { fr: "un yaourt", en: "a yogurt" },
+            { fr: "la formule petit-déjeuner", en: "the breakfast set/combo" },
+            { fr: "sur place ou à emporter?", en: "eat in or take away?" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "Ordering breakfast",
+          lines: [
+            { speaker: "Serveur", fr: "Bonjour! Vous prenez la formule petit-déjeuner?", en: "Hello! Will you have the breakfast set?" },
+            { speaker: "You", fr: "Oui, avec un café crème et un pain au chocolat.", en: "Yes, with a café crème and a pain au chocolat." },
+            { speaker: "Serveur", fr: "Très bien. Et un jus de fruit avec?", en: "Very good. And a fruit juice with it?" },
+            { speaker: "You", fr: "Un jus d'orange, s'il vous plaît.", en: "An orange juice, please." },
+            { speaker: "Serveur", fr: "Sur place ou à emporter?", en: "Eat in or take away?" },
+            { speaker: "You", fr: "Sur place, merci.", en: "Eat in, thanks." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Breakfast check",
+          questions: [
+            {
+              q: "'À emporter' means…",
+              options: ["to eat in", "to take away", "without sugar", "the set menu"],
+              correct: 1,
+              fb: "'à emporter' = take away; 'sur place' = eat in.",
+            },
+            {
+              q: "'Le déjeuner' is…",
+              options: ["breakfast", "lunch", "dinner", "a snack"],
+              correct: 1,
+              fb: "le petit-déjeuner = breakfast, le déjeuner = lunch, le dîner = dinner.",
+            },
+            {
+              q: "A 'viennoiserie' is…",
+              options: ["a savoury sandwich", "a pastry like a croissant", "a hot drink", "a type of bread roll only"],
+              correct: 1,
+              fb: "Viennoiseries are the buttery/sweet pastries: croissants, pains au chocolat, etc.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      slug: "cafe-apero",
+      title: "Apéro & drinks culture",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "L'apéro — the French ritual",
+          body: [
+            "<em>L'apéritif</em> ('l'apéro') is a pre-dinner drink with light snacks, often shared with friends after work or before a meal. It's as much about socializing as drinking.",
+            "When clinking glasses, French people say <em>Santé!</em> or <em>Tchin-tchin!</em> and make eye contact — look the other person in the eye, or superstition says bad luck. The verb is <em>trinquer</em> (to clink glasses / toast).",
+            "Beer comes in sizes: <em>un demi</em> is the standard ~25cl draught (not a half-litre!). For wine you might hear <em>un ballon de rouge</em> (a round glass of red). And <em>c'est ma tournée</em> means 'this round's on me.'",
+          ],
+          tip: {
+            label: "Un demi ≠ a half-litre",
+            body: "'Un demi' is the classic small draught beer, around 25cl. The name is historical, not a measure of what's in the glass. Order 'une pinte' if you want a full pint.",
+          },
+        },
+        {
+          type: "vocab",
+          heading: "Apéro & drinks vocabulary",
+          items: [
+            { fr: "l'apéritif (l'apéro)", en: "the pre-dinner drink/gathering" },
+            { fr: "trinquer", en: "to clink glasses / toast" },
+            { fr: "Santé! / Tchin-tchin!", en: "Cheers!" },
+            { fr: "un demi", en: "a small draught beer (~25cl)" },
+            { fr: "une pinte", en: "a pint" },
+            { fr: "un kir", en: "white wine with blackcurrant liqueur", note: "classic apéro" },
+            { fr: "des amuse-bouches / des cacahuètes", en: "nibbles / peanuts" },
+            { fr: "C'est ma tournée.", en: "This round's on me." },
+            { fr: "avec modération", en: "in moderation", note: "the legally required drink-aware tagline" },
+            { fr: "Tu prends quoi?", en: "What are you having?" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "Meeting friends for an apéro",
+          lines: [
+            { speaker: "Sophie", fr: "On prend l'apéro? Tu prends quoi?", en: "Shall we have an apéro? What are you having?" },
+            { speaker: "You", fr: "Un demi, s'il te plaît. Et toi?", en: "A small beer, please. And you?" },
+            { speaker: "Sophie", fr: "Un kir pour moi. C'est ma tournée!", en: "A kir for me. This round's on me!" },
+            { speaker: "You", fr: "Merci! Santé!", en: "Thanks! Cheers!" },
+            { speaker: "Sophie", fr: "Tchin-tchin! Regarde-moi dans les yeux, hein!", en: "Cheers! Look me in the eyes, eh!" },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "Shall we have an apéro? A small beer for me, please. Cheers!",
+          reference: "On prend l'apéro? Un demi pour moi, s'il te plaît. Santé!",
+          hint: "'shall we have' = on prend; small draught beer = un demi; cheers = Santé!",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

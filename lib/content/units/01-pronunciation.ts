@@ -160,6 +160,85 @@ export const UNIT_PRONUNCIATION: Unit = {
         },
       ],
     },
+    {
+      slug: "pronunciation-rhythm",
+      title: "Rhythm, stress & reading aloud",
+      estMinutes: 9,
+      pages: [
+        {
+          type: "intro",
+          heading: "French rhythm is even — stress lands at the end",
+          body: [
+            "English stresses one syllable hard and swallows the rest (<em>PHOtograph, phoTOgrapher</em>). French does the opposite: every syllable gets roughly <strong>equal length and weight</strong>, and a very light stress falls on the <em>last</em> syllable of a word or group.",
+            "This is why <em>important</em> sounds like an-por-TAN in French rather than im-POR-tant. Resist the urge to hammer one syllable — keep them flat and even, then lean gently on the final one.",
+            "French also links words into breath-groups. You don't pause between words the way English does; a whole phrase like <em>je ne sais pas</em> runs together as one smooth unit (jeun-say-PA).",
+          ],
+          keyPoint: "Equal-weight syllables, light stress on the last one of each group. Words flow together, not chopped apart.",
+        },
+        {
+          type: "tip",
+          heading: "The 'e muet' — the disappearing e",
+          body: "An unstressed <strong>e</strong> with no accent is often dropped in speech, especially in fast or casual French. <em>Je</em> becomes 'j', <em>le</em> shrinks, and <em>petit</em> can sound like 'p'tit'. You'll hear <em>je ne sais pas</em> collapse all the way to 'chais pas'. You don't have to drop them yet — but recognizing it helps you understand spoken French.",
+          example: { fr: "Je ne sais pas. → 'Chais pas.'", en: "I don't know. (the e's vanish in casual speech)" },
+        },
+        {
+          type: "vocab",
+          heading: "Letter combinations that aren't intuitive",
+          intro: "These spellings map to one sound each. Learn them and most words become readable.",
+          items: [
+            { fr: "ch", en: "like 'sh' in 'ship'", note: "chat, chocolat, riche" },
+            { fr: "gn", en: "like 'ny' in 'canyon'", note: "montagne, champagne, ligne" },
+            { fr: "qu", en: "like 'k' — the u is silent", note: "qui, quatre, musique" },
+            { fr: "ph", en: "like 'f'", note: "photo, téléphone, pharmacie" },
+            { fr: "th", en: "like plain 't' — never the English 'th'", note: "thé, théâtre, maths" },
+            { fr: "ill", en: "usually like 'y' in 'yes'", note: "fille, billet, travailler" },
+            { fr: "h", en: "always silent", note: "homme, heure, hôtel" },
+          ],
+        },
+        {
+          type: "tip",
+          heading: "h muet vs h aspiré",
+          body: "Every French <strong>h</strong> is silent, but there are two kinds. The <em>h muet</em> (mute h) allows elision and liaison: <em>l'homme</em>, <em>les hommes</em> (LAY-zom). The <em>h aspiré</em> (aspirated h) blocks them: <em>le héros</em> (not l'héros), <em>les héros</em> with no liaison. There's no rule — it's marked in dictionaries — but most common words use the mute h.",
+          example: { fr: "l'hôtel vs le hibou", en: "the hotel (elision) vs the owl (no elision — h aspiré)" },
+        },
+        {
+          type: "pronounce",
+          heading: "Read these aloud",
+          intro: "Keep syllables even, lean on the last one, and apply the letter rules above.",
+          items: [
+            { fr: "la pharmacie", en: "the pharmacy", tip: "ph = f: far-ma-SEE" },
+            { fr: "une bouteille de champagne", en: "a bottle of champagne", tip: "ill = y, gn = ny" },
+            { fr: "Qu'est-ce que c'est?", en: "What is it?", tip: "qu = k, run it together: kess-kuh-SAY" },
+            { fr: "le théâtre", en: "the theatre", tip: "th = t: tay-AHTR" },
+            { fr: "Je voudrais un billet.", en: "I'd like a ticket.", tip: "ill = y: bee-YAY" },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Reading check",
+          questions: [
+            {
+              q: "Where does the light stress fall in a French word or phrase?",
+              options: ["On the first syllable", "On the last syllable", "On the loudest vowel", "There's no stress at all"],
+              correct: 1,
+              fb: "French puts a gentle stress on the final syllable of a group and keeps the rest even.",
+            },
+            {
+              q: "How is 'gn' pronounced in 'montagne'?",
+              options: ["Hard g + n", "Like 'ny' in canyon", "Silent", "Like 'ng'"],
+              correct: 1,
+              fb: "'gn' = 'ny': mon-TA-ny. Same sound as Spanish ñ.",
+            },
+            {
+              q: "Why can you say 'l'homme' but not 'l'héros'?",
+              options: ["héros is plural", "homme has an h muet (allows elision); héros has h aspiré (blocks it)", "It's a spelling mistake", "héros is feminine"],
+              correct: 1,
+              fb: "h muet allows elision/liaison; h aspiré blocks both. It's lexical — dictionaries mark it.",
+            },
+          ],
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

@@ -93,6 +93,173 @@ export const UNIT_AIMER_VOULOIR: Unit = {
         },
       ],
     },
+    {
+      slug: "aimer-vouloir-modaux",
+      title: "Pouvoir, devoir & vouloir",
+      estMinutes: 9,
+      pages: [
+        {
+          type: "intro",
+          heading: "The three 'modal' verbs that unlock everything",
+          body: [
+            "<strong>Pouvoir</strong> (can / to be able to), <strong>devoir</strong> (must / to have to), and <strong>vouloir</strong> (to want) are followed directly by an infinitive — no preposition needed: <em>Je peux venir</em> (I can come), <em>Je dois partir</em> (I must leave), <em>Je veux manger</em> (I want to eat).",
+            "These three let you express ability, obligation, and desire — the backbone of everyday requests and plans. All three are irregular, so they're worth memorizing as a set.",
+            "Their conditional forms are the polite ones you'll use most: <em>je pourrais</em> (I could), <em>je devrais</em> (I should), <em>je voudrais</em> (I would like).",
+          ],
+          keyPoint: "pouvoir/devoir/vouloir + infinitive (no preposition). Conditional = polite: pourrais, devrais, voudrais.",
+        },
+        {
+          type: "conjugation",
+          heading: "Pouvoir — can / to be able to",
+          verb: "pouvoir",
+          meaning: "can, to be able to",
+          tenses: [
+            {
+              name: "présent",
+              forms: [
+                { person: "je", form: "peux", en: "I can" },
+                { person: "tu", form: "peux", en: "you can" },
+                { person: "il/elle/on", form: "peut", en: "he/she/one can" },
+                { person: "nous", form: "pouvons", en: "we can" },
+                { person: "vous", form: "pouvez", en: "you can" },
+                { person: "ils/elles", form: "peuvent", en: "they can" },
+              ],
+            },
+          ],
+        },
+        {
+          type: "conjugation",
+          heading: "Devoir & vouloir",
+          verb: "devoir / vouloir",
+          meaning: "must / to want",
+          intro: "Two more irregulars. Note how similar their endings are to pouvoir.",
+          tenses: [
+            {
+              name: "devoir (must)",
+              forms: [
+                { person: "je", form: "dois", en: "I must" },
+                { person: "tu", form: "dois", en: "you must" },
+                { person: "il/elle/on", form: "doit", en: "he/she/one must" },
+                { person: "nous", form: "devons", en: "we must" },
+                { person: "vous", form: "devez", en: "you must" },
+                { person: "ils/elles", form: "doivent", en: "they must" },
+              ],
+            },
+            {
+              name: "vouloir (to want)",
+              forms: [
+                { person: "je", form: "veux", en: "I want" },
+                { person: "tu", form: "veux", en: "you want" },
+                { person: "il/elle/on", form: "veut", en: "he/she/one wants" },
+                { person: "nous", form: "voulons", en: "we want" },
+                { person: "vous", form: "voulez", en: "you want" },
+                { person: "ils/elles", form: "veulent", en: "they want" },
+              ],
+            },
+          ],
+        },
+        {
+          type: "fillBlank",
+          heading: "Conjugate the modal",
+          items: [
+            { template: "Est-ce que je ___ entrer? (pouvoir)", answer: "peux", en: "May I come in?" },
+            { template: "Nous ___ partir maintenant. (devoir)", answer: "devons", en: "We must leave now." },
+            { template: "Ils ___ visiter le Louvre. (vouloir)", answer: "veulent", en: "They want to visit the Louvre." },
+            { template: "Tu ___ m'aider? (pouvoir)", answer: "peux", en: "Can you help me?" },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "I have to leave, but I want to come back tomorrow.",
+          reference: "Je dois partir, mais je veux revenir demain.",
+          hint: "must = devoir; want = vouloir; both take an infinitive directly",
+        },
+      ],
+    },
+    {
+      slug: "aimer-vouloir-loisirs",
+      title: "Hobbies & free time",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Jouer à, jouer de, faire de",
+          body: [
+            "To talk about activities, French uses specific structures. For sports and games: <em>jouer à</em> — <em>jouer au foot</em>, <em>jouer aux cartes</em>. For musical instruments: <em>jouer de</em> — <em>jouer du piano</em>, <em>jouer de la guitare</em>.",
+            "Even more common is <em>faire de</em> for activities and sports: <em>faire du vélo</em> (to cycle), <em>faire de la natation</em> (to swim), <em>faire de la randonnée</em> (to hike). Remember <em>de + le = du</em>, <em>de + les = des</em>.",
+            "Combine these with the like/want verbs you already know: <em>J'aime faire du vélo</em>, <em>Je voudrais apprendre le piano</em>.",
+          ],
+          keyPoint: "jouer à + sport/game. jouer de + instrument. faire de + activity. (du / de la / des)",
+        },
+        {
+          type: "vocab",
+          heading: "Hobbies & leisure",
+          items: [
+            { fr: "le temps libre", en: "free time" },
+            { fr: "faire du sport", en: "to do sport / exercise" },
+            { fr: "jouer au foot / au tennis", en: "to play football / tennis" },
+            { fr: "jouer du piano / de la guitare", en: "to play piano / guitar" },
+            { fr: "faire du vélo", en: "to cycle / ride a bike" },
+            { fr: "la lecture / lire", en: "reading / to read" },
+            { fr: "la cuisine / cuisiner", en: "cooking / to cook" },
+            { fr: "voyager", en: "to travel" },
+            { fr: "se promener", en: "to go for a walk", note: "reflexive verb" },
+          ],
+        },
+        {
+          type: "vocab",
+          heading: "How often?",
+          intro: "Frequency words usually go right after the verb.",
+          items: [
+            { fr: "toujours", en: "always" },
+            { fr: "souvent", en: "often" },
+            { fr: "parfois / quelquefois", en: "sometimes" },
+            { fr: "rarement", en: "rarely" },
+            { fr: "ne … jamais", en: "never", note: "wraps the verb: je ne joue jamais" },
+            { fr: "une fois par semaine", en: "once a week" },
+            { fr: "tous les jours", en: "every day" },
+            { fr: "le week-end", en: "on weekends" },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "Talking about free time",
+          lines: [
+            { speaker: "Nadia", fr: "Qu'est-ce que tu fais le week-end?", en: "What do you do on weekends?" },
+            { speaker: "You", fr: "Je fais souvent du vélo, et j'aime cuisiner.", en: "I often cycle, and I like cooking." },
+            { speaker: "Nadia", fr: "Moi, je joue de la guitare. Tu joues d'un instrument?", en: "Me, I play guitar. Do you play an instrument?" },
+            { speaker: "You", fr: "Non, mais je voudrais apprendre le piano.", en: "No, but I'd like to learn piano." },
+            { speaker: "Nadia", fr: "C'est génial! Tu as le temps?", en: "That's great! Do you have the time?" },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Activity check",
+          questions: [
+            {
+              q: "How do you say 'to play the guitar'?",
+              options: ["jouer à la guitare", "jouer de la guitare", "faire la guitare", "jouer guitare"],
+              correct: 1,
+              fb: "Instruments take 'jouer de': jouer de la guitare, jouer du piano.",
+            },
+            {
+              q: "'Je fais du vélo' means…",
+              options: ["I make a bike", "I cycle / ride a bike", "I want a bike", "I sell bikes"],
+              correct: 1,
+              fb: "'faire du vélo' = to cycle. 'faire de' covers many activities.",
+            },
+            {
+              q: "Where does 'souvent' usually go in 'I often cook'?",
+              options: ["Before the subject", "Right after the verb: Je cuisine souvent", "At the very end only", "Before the subject pronoun"],
+              correct: 1,
+              fb: "Frequency adverbs typically follow the conjugated verb: Je cuisine souvent.",
+            },
+          ],
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

@@ -79,6 +79,122 @@ export const UNIT_SUBJONCTIF: Unit = {
         },
       ],
     },
+    {
+      slug: "subjonctif-emotion-doute",
+      title: "More triggers: emotion & doubt",
+      estMinutes: 9,
+      pages: [
+        {
+          type: "intro",
+          heading: "Beyond 'il faut que'",
+          body: [
+            "Necessity isn't the only trigger. The subjunctive also follows expressions of <strong>emotion</strong> (<em>je suis content que</em>, <em>j'ai peur que</em>, <em>c'est dommage que</em>), <strong>desire/will</strong> (<em>je veux que</em>, <em>j'aimerais que</em>), and <strong>doubt</strong> (<em>je doute que</em>, <em>je ne crois pas que</em>).",
+            "Certain conjunctions always take the subjunctive too: <em>bien que</em> / <em>quoique</em> (although), <em>avant que</em> (before), <em>pour que</em> / <em>afin que</em> (so that), <em>à condition que</em> (provided that).",
+            "The trigger sits in the first clause; the subjunctive verb follows <em>que</em> in the second. <em>Je suis content que tu sois là</em> (I'm glad you're here).",
+          ],
+          keyPoint: "Triggers: emotion (content/peur que), will (veux que), doubt (doute que). Conjunctions: bien que, avant que, pour que.",
+        },
+        {
+          type: "vocab",
+          heading: "Subjunctive triggers",
+          items: [
+            { fr: "je suis content(e) que", en: "I'm glad that" },
+            { fr: "j'ai peur que", en: "I'm afraid that" },
+            { fr: "c'est dommage que", en: "it's a shame that" },
+            { fr: "j'aimerais que", en: "I'd like (someone) to" },
+            { fr: "je doute que", en: "I doubt that" },
+            { fr: "je ne crois pas que", en: "I don't think that" },
+            { fr: "bien que / quoique", en: "although" },
+            { fr: "avant que", en: "before" },
+            { fr: "pour que / afin que", en: "so that" },
+            { fr: "à condition que", en: "provided that" },
+          ],
+        },
+        {
+          type: "fillBlank",
+          heading: "Subjunctive after triggers",
+          items: [
+            { template: "Je suis content que tu ___ (être) là.", answer: "sois", en: "I'm glad you're here." },
+            { template: "Bien qu'il ___ (faire) froid, on sort.", answer: "fasse", en: "Although it's cold, we're going out." },
+            { template: "J'ai peur qu'il ___ (avoir) un problème.", answer: "ait", en: "I'm afraid he has a problem." },
+            { template: "Je t'explique pour que tu ___ (comprendre).", answer: "comprennes", en: "I'm explaining so that you understand." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Trigger check",
+          questions: [
+            {
+              q: "Which expression takes the subjunctive?",
+              options: ["Je pense que…", "Je suis sûr que…", "Bien que…", "Il est vrai que…"],
+              correct: 2,
+              fb: "'Bien que' (although) always triggers the subjunctive. Certainty (je pense/je suis sûr) takes the indicative.",
+            },
+            {
+              q: "'J'ai peur qu'il soit en retard' uses the subjunctive because…",
+              options: ["it's a question", "'avoir peur que' expresses emotion (a trigger)", "soit is irregular", "it's future"],
+              correct: 1,
+              fb: "Emotion (fear) triggers the subjunctive after 'que'.",
+            },
+            {
+              q: "'Avant que tu partes' — 'partes' is subjunctive because…",
+              options: ["avant que always takes the subjunctive", "partir is irregular", "it's negative", "it's past"],
+              correct: 0,
+              fb: "'Avant que' is one of the conjunctions that always take the subjunctive.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      slug: "subjonctif-vs-infinitif",
+      title: "Subjunctive vs infinitive",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "Same subject? Use the infinitive instead",
+          body: [
+            "Here's the rule that saves you a lot of subjunctive: you only use it when the two clauses have <strong>different subjects</strong>. If the subject is the same, French drops the <em>que</em> and uses an <strong>infinitive</strong>.",
+            "Compare: <em>Je veux <strong>partir</strong></em> (I want to leave — same subject, infinitive) vs <em>Je veux <strong>que tu partes</strong></em> (I want you to leave — different subjects, subjunctive).",
+            "Same with necessity: <em>Il faut <strong>partir</strong></em> (one must leave / it's necessary to leave — general) vs <em>Il faut <strong>que je parte</strong></em> (I must leave — specified subject).",
+          ],
+          keyPoint: "Same subject → infinitive (Je veux partir). Different subjects → que + subjunctive (Je veux que tu partes).",
+        },
+        {
+          type: "vocab",
+          heading: "Infinitive vs subjunctive pairs",
+          items: [
+            { fr: "Je veux partir.", en: "I want to leave. (same subject)" },
+            { fr: "Je veux que tu partes.", en: "I want you to leave. (different)" },
+            { fr: "Il faut manger.", en: "One must eat. (general)" },
+            { fr: "Il faut que je mange.", en: "I must eat. (specified subject)" },
+            { fr: "Je suis content de venir.", en: "I'm glad to come. (same subject, de + infinitive)" },
+            { fr: "Je suis content que tu viennes.", en: "I'm glad you're coming. (different)" },
+            { fr: "avant de partir", en: "before leaving (same subject)" },
+            { fr: "avant que tu partes", en: "before you leave (different)" },
+          ],
+        },
+        {
+          type: "fillBlank",
+          heading: "Infinitive or subjunctive?",
+          items: [
+            { template: "Je veux ___ (partir) tôt. (I leave)", answer: "partir", en: "I want to leave early." },
+            { template: "Je veux que tu ___ (partir) tôt. (you leave)", answer: "partes", en: "I want you to leave early." },
+            { template: "Il faut ___ (faire) attention. (general)", answer: "faire", en: "One must be careful." },
+            { template: "Il faut que nous ___ (faire) attention. (we)", answer: "fassions", en: "We must be careful." },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "I want to leave, but I want you to stay.",
+          reference: "Je veux partir, mais je veux que tu restes.",
+          hint: "same subject → infinitive (partir); different subject → subjunctive (que tu restes)",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

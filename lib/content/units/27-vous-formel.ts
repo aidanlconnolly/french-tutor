@@ -64,6 +64,137 @@ export const UNIT_VOUS_FORMEL: Unit = {
         },
       ],
     },
+    {
+      slug: "vous-formel-email",
+      title: "Formal emails & written politeness",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "French written formality is its own world",
+          body: [
+            "A formal French email or letter follows set formulas. Open with <em>Madame, Monsieur,</em> (if you don't know the person) — comma, then a line break. No 'Dear' equivalent is needed in formal writing.",
+            "The body uses <em>vous</em> throughout. To attach something: <em>Veuillez trouver ci-joint…</em> (Please find attached…). To request: <em>Je vous serais reconnaissant(e) de…</em> (I would be grateful if you would…).",
+            "The closing is famously elaborate. For everyday professional email, <em>Cordialement</em> (kind regards) is the safe default. The full formal version is <em>Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.</em>",
+          ],
+          keyPoint: "Open: 'Madame, Monsieur,'. Attach: Veuillez trouver ci-joint… Close: Cordialement (everyday) / full formal salutation (letters).",
+        },
+        {
+          type: "vocab",
+          heading: "Email & letter formulas",
+          items: [
+            { fr: "Madame, Monsieur,", en: "Dear Sir or Madam,", note: "standard opener to an unknown reader" },
+            { fr: "Je vous écris au sujet de…", en: "I'm writing regarding…" },
+            { fr: "Veuillez trouver ci-joint…", en: "Please find attached…" },
+            { fr: "Je vous serais reconnaissant(e) de…", en: "I would be grateful if you would…" },
+            { fr: "Dans l'attente de votre réponse,", en: "Looking forward to your reply," },
+            { fr: "Cordialement,", en: "Kind regards," },
+            { fr: "Bien à vous,", en: "Yours sincerely, (warmer)" },
+            { fr: "Je vous prie d'agréer mes salutations distinguées.", en: "Yours faithfully. (very formal)" },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Written register check",
+          questions: [
+            {
+              q: "How do you open a formal email to someone you don't know?",
+              options: ["Salut!", "Cher ami,", "Madame, Monsieur,", "Bonjour toi,"],
+              correct: 2,
+              fb: "'Madame, Monsieur,' is the standard formal opener to an unknown reader.",
+            },
+            {
+              q: "'Veuillez trouver ci-joint le document' means…",
+              options: ["I lost the document", "Please find the attached document", "The document is late", "Sign the document"],
+              correct: 1,
+              fb: "'ci-joint' = attached/enclosed; 'veuillez trouver' = please find.",
+            },
+            {
+              q: "A safe everyday professional sign-off is…",
+              options: ["Bisous", "Cordialement", "À plus", "Salut"],
+              correct: 1,
+              fb: "'Cordialement' is the neutral professional default. 'Bisous'/'À plus' are informal.",
+            },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "Dear Sir or Madam, I am writing regarding my reservation. Kind regards,",
+          reference: "Madame, Monsieur, je vous écris au sujet de ma réservation. Cordialement,",
+          hint: "Dear Sir or Madam = Madame, Monsieur,; regarding = au sujet de; Kind regards = Cordialement",
+        },
+      ],
+    },
+    {
+      slug: "vous-formel-telephone",
+      title: "Phone & professional etiquette",
+      estMinutes: 8,
+      pages: [
+        {
+          type: "intro",
+          heading: "On the phone in French",
+          body: [
+            "French phone calls have their own set phrases. You answer with <em>Allô?</em> (only on the phone — never as a face-to-face greeting). State your purpose with <em>Je vous appelle au sujet de…</em>",
+            "Reception/switchboard language: <em>Ne quittez pas</em> (Hold the line / Don't hang up), <em>Je vous le/la passe</em> (I'll put you through to him/her), <em>C'est de la part de qui?</em> (Who's calling?).",
+            "If the person isn't available: <em>Puis-je laisser un message?</em> (May I leave a message?) and <em>Je rappellerai plus tard</em> (I'll call back later).",
+          ],
+          keyPoint: "Answer: Allô? Hold: Ne quittez pas. Put through: Je vous le passe. 'C'est de la part de qui?' = Who's calling?",
+        },
+        {
+          type: "vocab",
+          heading: "Phone vocabulary",
+          items: [
+            { fr: "Allô?", en: "Hello? (phone only)" },
+            { fr: "Je vous appelle au sujet de…", en: "I'm calling regarding…" },
+            { fr: "C'est de la part de qui?", en: "Who's calling?" },
+            { fr: "Ne quittez pas.", en: "Hold the line, please." },
+            { fr: "Je vous le / la passe.", en: "I'll put you through (to him / her)." },
+            { fr: "Pourriez-vous patienter?", en: "Could you hold?" },
+            { fr: "Puis-je laisser un message?", en: "May I leave a message?" },
+            { fr: "Je rappellerai plus tard.", en: "I'll call back later." },
+            { fr: "Vous avez fait un faux numéro.", en: "You have the wrong number." },
+          ],
+        },
+        {
+          type: "dialogue",
+          heading: "A professional call",
+          lines: [
+            { speaker: "Standard", fr: "Cabinet Lefèvre, bonjour.", en: "Lefèvre office, hello." },
+            { speaker: "You", fr: "Bonjour, je voudrais parler à Madame Roche, s'il vous plaît.", en: "Hello, I'd like to speak to Mrs. Roche, please." },
+            { speaker: "Standard", fr: "C'est de la part de qui?", en: "Who's calling?" },
+            { speaker: "You", fr: "De la part de Monsieur Garcia, au sujet du rendez-vous.", en: "It's Mr. Garcia, regarding the appointment." },
+            { speaker: "Standard", fr: "Ne quittez pas, je vous la passe.", en: "Hold the line, I'll put you through." },
+            { speaker: "You", fr: "Je vous remercie.", en: "Thank you." },
+          ],
+        },
+        {
+          type: "multipleChoice",
+          heading: "Phone etiquette check",
+          questions: [
+            {
+              q: "'Ne quittez pas' on the phone means…",
+              options: ["Don't leave the building", "Hold the line / don't hang up", "Don't worry", "Goodbye"],
+              correct: 1,
+              fb: "Literally 'don't leave' — i.e. hold the line.",
+            },
+            {
+              q: "'C'est de la part de qui?' asks…",
+              options: ["What's it about?", "Who's calling?", "Which department?", "When can you call back?"],
+              correct: 1,
+              fb: "It's the standard way to ask who is calling.",
+            },
+            {
+              q: "'Allô' should be used…",
+              options: ["as a greeting in person", "only when answering the phone", "to end a call", "in formal emails"],
+              correct: 1,
+              fb: "'Allô' is phone-only. In person you'd say 'Bonjour'.",
+            },
+          ],
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,

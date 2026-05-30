@@ -182,6 +182,85 @@ export const UNIT_ETRE_AVOIR: Unit = {
         },
       ],
     },
+    {
+      slug: "etre-avoir-aller-faire",
+      title: "Aller, faire & the near future",
+      estMinutes: 10,
+      pages: [
+        {
+          type: "intro",
+          heading: "Aller and faire — two more verbs you'll use hourly",
+          body: [
+            "<strong>Aller</strong> (to go) and <strong>faire</strong> (to do / to make) are the next two essential irregular verbs after être and avoir. Both are irregular and both power dozens of everyday expressions.",
+            "Aller has a second job: <em>aller</em> + an infinitive forms the <strong>futur proche</strong> (near future), exactly like English 'going to': <em>Je vais manger</em> = I'm going to eat. This is the easiest way to talk about the future, so learn it early.",
+            "Faire shows up in weather (<em>il fait beau</em>), chores (<em>faire les courses</em>), and activities (<em>faire du sport</em>) — often where English wouldn't use 'do' or 'make' at all.",
+          ],
+          keyPoint: "aller + infinitive = near future ('going to'). faire = do/make, and lots of set expressions.",
+        },
+        {
+          type: "conjugation",
+          heading: "Aller — to go",
+          verb: "aller",
+          meaning: "to go",
+          tenses: [
+            {
+              name: "présent",
+              forms: [
+                { person: "je", form: "vais", en: "I go / I'm going" },
+                { person: "tu", form: "vas", en: "you go" },
+                { person: "il/elle/on", form: "va", en: "he/she/one goes" },
+                { person: "nous", form: "allons", en: "we go" },
+                { person: "vous", form: "allez", en: "you go (formal/plural)" },
+                { person: "ils/elles", form: "vont", en: "they go" },
+              ],
+            },
+          ],
+        },
+        {
+          type: "conjugation",
+          heading: "Faire — to do / to make",
+          verb: "faire",
+          meaning: "to do / to make",
+          tenses: [
+            {
+              name: "présent",
+              forms: [
+                { person: "je", form: "fais", en: "I do / I make" },
+                { person: "tu", form: "fais", en: "you do" },
+                { person: "il/elle/on", form: "fait", en: "he/she/one does" },
+                { person: "nous", form: "faisons", en: "we do", },
+                { person: "vous", form: "faites", en: "you do (formal/plural)" },
+                { person: "ils/elles", form: "font", en: "they do" },
+              ],
+            },
+          ],
+        },
+        {
+          type: "tip",
+          heading: "aller + infinitive, and faire expressions",
+          body: "For the near future, just conjugate <em>aller</em> and add an infinitive: <em>On va visiter le Louvre</em> (We're going to visit the Louvre). For <em>faire</em>, learn the set phrases whole: <em>faire les courses</em> (to do the shopping), <em>faire la cuisine</em> (to cook), <em>faire une promenade</em> (to take a walk), and weather: <em>il fait beau / froid / chaud</em>.",
+          example: { fr: "Demain, on va faire les courses.", en: "Tomorrow, we're going to do the shopping." },
+        },
+        {
+          type: "fillBlank",
+          heading: "Conjugate aller or faire",
+          items: [
+            { template: "Je ___ à Paris demain. (aller)", answer: "vais", en: "I'm going to Paris tomorrow." },
+            { template: "Il ___ beau aujourd'hui. (faire)", answer: "fait", en: "The weather is nice today." },
+            { template: "Nous ___ visiter le musée. (aller)", answer: "allons", en: "We're going to visit the museum." },
+            { template: "Vous ___ la cuisine ce soir? (faire)", answer: "faites", en: "Are you cooking tonight?" },
+          ],
+        },
+        {
+          type: "translate",
+          heading: "Translate",
+          direction: "en-to-fr",
+          prompt: "We're going to eat at a restaurant tonight.",
+          reference: "On va manger au restaurant ce soir.",
+          hint: "near future: on va + infinitive; 'at the restaurant' = au restaurant; 'tonight' = ce soir",
+        },
+      ],
+    },
   ],
   checkpoint: {
     passingPct: 80,
